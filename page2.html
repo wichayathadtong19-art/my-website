@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>หน้าที่ 2 - ตารางข้อมูลยาเสพติด</title>
+    <style>
+        body {
+            background-color: #000000;
+            color: #ffffff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 900px;
+            margin: 50px auto 20px auto;
+            background-color: #111111;
+            padding: 30px;
+            border-radius: 10px;
+            border-top: 5px solid #ffcc00;
+            border-bottom: 5px solid #ff0000;
+            box-shadow: 0 0 20px rgba(255, 204, 0, 0.2);
+        }
+        h1 {
+            color: #ff0000;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            background-color: #1a1a1a;
+        }
+        th, td {
+            border: 2px solid #333;
+            padding: 12px;
+            text-align: center;
+            vertical-align: middle;
+        }
+        th {
+            background-color: #ff0000;
+            color: #ffffff;
+        }
+        tr:nth-child(even) {
+            background-color: #222;
+        }
+        tr:hover {
+            background-color: #2b2b2b;
+        }
+        .drug-img {
+            width: 100px;
+            height: 70px;
+            object-fit: cover;
+            border-radius: 5px;
+            border: 1px solid #ffcc00;
+            background-color: #333;
+        }
+        .yt-link {
+            color: #ffcc00;
+            text-decoration: none;
+            font-weight: bold;
+            display: inline-block;
+            padding: 6px 12px;
+            border: 1px solid #ffcc00;
+            border-radius: 4px;
+            transition: 0.3s;
+        }
+        .yt-link:hover {
+            background-color: #ffcc00;
+            color: #000;
+            text-decoration: none;
+        }
+        .nav-btn {
+            display: inline-block;
+            background-color: #ffcc00;
+            color: #000;
+            padding: 10px 20px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            margin-top: 20px;
+            transition: 0.3s;
+        }
+        .nav-btn:hover {
+            background-color: #ff0000;
+            color: #fff;
+        }
+        .footer {
+            text-align: center;
+            padding: 15px;
+            color: #ffcc00;
+            font-weight: bold;
+            font-size: 1.1rem;
+            background-color: #111111;
+            border-top: 2px solid #ff0000;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>ตารางแสดงสารเสพติดที่มีคนติดเยอะที่สุด</h1>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>อันดับ</th>
+                    <th>ชื่อยาเสพติด</th>
+                    <th>ภาพประกอบ</th>
+                    <th>ข้อมูลเพิ่มเติม (YouTube)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>ยาบ้า</td>
+                    <td><img src="https://picsum.photos/id/1062/200/150" alt="ยาบ้า" class="drug-img"></td>
+                    <td><a href="http://www.youtube.com/watch?v=IAqWKdo0-Nw" target="_blank" class="yt-link">🎬 ดูข้อมูลเกี่ยวกับยาบ้า</a></td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>ยาไอซ์</td>
+                    <td><img src="https://picsum.photos/id/445/200/150" alt="ยาไอซ์" class="drug-img"></td>
+                    <td><a href="http://www.youtube.com/watch?v=_2u-MABw6wY" target="_blank" class="yt-link">🎬 ดูข้อมูลเกี่ยวกับยาไอซ์</a></td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>เฮโรอีน</td>
+                    <td><img src="https://picsum.photos/id/1020/200/150" alt="เฮโรอีน" class="drug-img"></td>
+                    <td><a href="http://www.youtube.com/watch?v=-c6GoX2ENP8" target="_blank" class="yt-link">🎬 ดูข้อมูลเกี่ยวกับเฮโรอีน</a></td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>กัญชา (กรณีใช้ในทางที่ผิด)</td>
+                    <td><img src="https://picsum.photos/id/824/200/150" alt="กัญชา" class="drug-img"></td>
+                    <td><a href="https://www.youtube.com/watch?v=Xbbzgm7pUDk" target="_blank" class="yt-link">🎬 ดูข้อมูลเกี่ยวกับกัญชา</a></td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>ยาอี</td>
+                    <td><img src="https://picsum.photos/id/431/200/150" alt="ยาอี" class="drug-img"></td>
+                    <td><a href="https://www.youtube.com/watch?v=aozRpCju-Qs" target="_blank" class="yt-link">🎬 ดูข้อมูลเกี่ยวกับยาอี</a></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div style="text-align: center;">
+            <a href="index.html" class="nav-btn">&larr; กลับไปหน้าที่ 1</a>
+        </div>
+    </div>
+
+    <div class="footer">
+        ผู้จัดทำ: วิชญะ ธาตุทอง 020
+    </div>
+
+</body>
+</html>

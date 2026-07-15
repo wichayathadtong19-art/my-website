@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>หน้าแรก - ข้อมูลยาเสพติด</title>
+    <style>
+        body {
+            background-color: #000000;
+            color: #ffffff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1518173946687-a4c8a3b1f98e');
+            background-size: cover;
+            background-attachment: fixed;
+            background-position: center;
+        }
+        .container {
+            max-width: 800px;
+            margin: 50px auto 20px auto;
+            background-color: rgba(26, 26, 26, 0.9);
+            padding: 30px;
+            border-radius: 10px;
+            border-top: 5px solid #ff0000;
+            border-bottom: 5px solid #ffcc00;
+            box-shadow: 0 0 20px rgba(255, 0, 0, 0.3);
+        }
+        h1 {
+            color: #ffcc00;
+            text-align: center;
+        }
+        h2 {
+            color: #ff0000;
+            border-left: 5px solid #ffcc00;
+            padding-left: 10px;
+        }
+        p {
+            line-height: 1.6;
+            color: #e0e0e0;
+        }
+        .danger-list {
+            background-color: #111;
+            padding: 20px 20px 20px 40px;
+            border-radius: 5px;
+            border-left: 3px solid #ff0000;
+        }
+        .danger-list li {
+            margin-bottom: 10px;
+            color: #ffcc00;
+        }
+        .danger-list li span {
+            color: #fff;
+        }
+        .nav-btn {
+            display: inline-block;
+            background-color: #ff0000;
+            color: #fff;
+            padding: 10px 20px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            margin-top: 20px;
+            transition: 0.3s;
+        }
+        .nav-btn:hover {
+            background-color: #ffcc00;
+            color: #000;
+        }
+        .audio-container {
+            margin: 20px 0;
+            background: #222;
+            padding: 10px;
+            border-radius: 5px;
+            text-align: center;
+        }
+        .footer {
+            text-align: center;
+            padding: 15px;
+            color: #ffcc00;
+            font-weight: bold;
+            font-size: 1.1rem;
+            background-color: #111111;
+            border-top: 2px solid #ff0000;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>ประวัติและข้อมูลยาเสพติด</h1>
+        
+        <h2>สารเสพติดคืออะไร?</h2>
+        <p>ยาเสพติด หรือ สารเสพติด หมายถึง สารใดก็ตามที่เกิดขึ้นตามธรรมชาติ หรือสารที่สังเคราะห์ขึ้น เมื่อนำเข้าสู่ร่างกายไม่ว่าจะโดยวิธีรับประทาน ดม สูบ ฉีด หรือด้วยวิธีใดๆ แล้ว ทำให้เกิดผลต่อร่างกายและจิตใจ นอกจากนี้ยังทำให้เกิดการเสพติดเนื่องจากต้องการสารนั้นในปริมาณที่เพิ่มขึ้นเรื่อยๆ</p>
+        
+        <div class="audio-container">
+            <p style="margin-top:0; color:#ffcc00;">🎵 ฟังเพลงประกอบ (Background Music)</p>
+            <audio controls autoplay loop>
+                <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+                เบราว์เซอร์ของคุณไม่รองรับการเล่นไฟล์เสียง
+            </audio>
+        </div>
+
+        <h2>6 รายการสารเสพติดที่เป็นอันตรายที่สุด</h2>
+        <ul class="danger-list">
+            <li><span>เฮโรอีน (Heroin) - สารเสพติดร้ายแรงที่มีฤทธิ์เสพติดสูงและทำลายระบบประสาทอย่างรุนแรง</span></li>
+            <li><span>ยาบ้า (Methamphetamine) - สารกระตุ้นระบบประสาทส่วนกลาง ทำให้เกิดอาการประสาทหลอน</span></li>
+            <li><span>โคเคน (Cocaine) - สารสกัดจากใบโคคา มีฤทธิ์กระตุ้นประสาทอย่างแรง ส่งผลต่อหัวใจ</span></li>
+            <li><span>ยาไอซ์ (Crystal Meth) - เมทแอมเฟตามีนบริสุทธิ์รูปผลึก ออกฤทธิ์ทำลายสมองและร่างกายรวดเร็ว</span></li>
+            <li><span>ยาอี / ยาเลิฟ (Ecstasy) - สารหลอนประสาทและกระตุ้นประสาท นิยมใช้ในสถานบันเทิง อันตรายถึงชีวิต</span></li>
+            <li><span>ฝิ่น (Opium) - สารธรรมชาติที่ได้จากยางของดอกฝิ่น มีฤทธิ์กดระบบประสาทและเป็นสารตั้งต้นของสารเสพติดอื่น</span></li>
+        </ul>
+
+        <div style="text-align: center;">
+            <a href="page2.html" class="nav-btn">ไปที่ หน้าที่ 2 (ตารางข้อมูล) &rarr;</a>
+        </div>
+    </div>
+
+    <div class="footer">
+        ผู้จัดทำ: วิชญะ ธาตุทอง 020
+    </div>
+
+</body>
+</html>
